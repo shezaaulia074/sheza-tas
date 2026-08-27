@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(170, 125, 125);
+    color: #333;
+}
+
+
+/* NAVBAR */
+
+header {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.logo {
+    font-size: 70px;
+    font-weight: bold;
+    color: #4f5f3d;
+    font-family: "Elsie", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+     font-family: "Elsie", serif;
+  font-weight: 400px;
+  font-style: normal;
+}
+
+nav a:hover {
+    color: #65794c;
+}
+
+
+/* HOME */
+
+.home {
+    min-height: 90vh;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.home-text {
+    max-width: 550px;
+}
+
+.home-text h1 {
+    font-size: 60px;
+    color: #4f5f3d;
+    margin-bottom: 20px;
+    font-family: "Elsie", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.home-text p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    font-family: "Elsie", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.home-image img {
+    width: 430px;
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px #ccc;
+}
+
+.button {
+    display: inline-block;
+    background-color: #4f5f3d;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #687c50;
+}
+
+
+/* PRODUK */
+
+.produk {
+    background-color: white;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.produk h2 {
+    font-size: 38px;
+    color: #4f5f3d;
+    margin-bottom: 10px;
+}
+
+.deskripsi {
+    margin-bottom: 40px;
+    color: #666;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* CARD */
+
+.card {
+    background-color: #f5f5f0;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #ddd;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: #4f5f3d;
+    margin: 15px 0 10px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 45px;
+}
+
+.card h4 {
+    font-size: 18px;
+    margin: 15px;
+}
+
+.card button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    background-color: #4f5f3d;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background-color: #687c50;
+}
+
+
+/* TENTANG */
+.tentang {
+    padding: 80px 15%;
+    text-align: center;
+}
+
+.tentang h2 {
+    color: #4f5f3d;
+    font-size: 35px;
+    margin-bottom: 20px;
+    font-family: "Elsie", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tentang p {
+    line-height: 1.8;
+    font-family: "Elsie", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* KONTAK */
+.kontak {
+    padding: 70px;
+    text-align: center;
+    background-color: #e7eadf;
+}
+
+.kontak h2 {
+    color: #4f5f3d;
+    margin-bottom: 20px;
+}
+
+.kontak p {
+    margin: 10px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #4f5f3d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .produk-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .home-text h1 {
+        font-size: 42px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+
+        font-size: 14px;
+    }
+
+    .produk-container {
+        grid-template-columns: 1fr;
+    }
+}
